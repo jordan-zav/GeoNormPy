@@ -25,6 +25,14 @@ diagnostics and batch-ready tables from Python or the command line.
 > measured modal mineralogy and does not replace petrography, field relations
 > or an appropriate classification diagram such as QAPF.
 
+## GeoNormML integration
+
+GeoNormPy provides the CIPW calculation profiles. GeoNormML maintains the
+Peruvian training cohort and the frozen classifier manifests. Its v5 plutonic
+workflow pins GeoNormPy 1.1.0, the Verma 2003 profile and an explicit iron policy.
+See the [GeoNormML documentation](https://github.com/jordan-zav/GeoNormML/tree/main/docs)
+for the baseline and model contract.
+
 ## Legacy and congress reference
 
 The earlier GeoNormPy / GeoNormML work was **presented as a technical paper at the

@@ -107,5 +107,5 @@ comparación exhaustiva entre implementaciones sobre patrones certificados.
 La conservación estequiométrica y los tests no certifican exactitud geológica.
 
 Los controles reproducibles y el resumen numérico se guardaron en
-O:\0. Projects\RepoSyncLogs con prefijo geonormpy y fecha 20261025. La corrección
+un registro local de sincronización con prefijo geonormpy y fecha 20261025. La corrección
 queda local, sin commit, push ni publicación. Los modelos ML no se reentrenaron.

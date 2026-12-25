@@ -91,7 +91,7 @@ El [resumen JSON](../benchmarks/results/cipw_profiles_20261026.json) conserva
 semillas, hashes del motor y del ejecutor, denominadores y métricas.
 El ejecutor es benchmarks/benchmark_profiles.py; sus opciones están en
 benchmarks/README.md. Los CSV completos y el wheel de esta ejecución están
-en D:\DevResources\Sessions\GeoNormPy\profiles_20261026_1793025667018,
+en un directorio de sesión local aislado,
 subdirectorios results_final y wheels_final.
 
 Las fases puras, sustituyentes y componentes libres se comprueban mediante

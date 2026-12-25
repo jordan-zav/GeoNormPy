@@ -95,7 +95,7 @@ benchmark_accessories.py requiere --reference-deps y --output, como el
 ejecutor anterior; output debe ser un directorio nuevo.
 
 Los CSV de esta ampliación están en
-D:\DevResources\Sessions\GeoNormPy\accessories_20261026_1513_final.
+un directorio de sesión local aislado (accessories_20261026_1513_final).
 Se conserva también la ejecución exploratoria anterior.
 
 Estas pruebas amplían la evidencia numérica y las comprobaciones de ramas;

@@ -11,8 +11,8 @@ pyrolite 0.3.8.post1 y periodictable 2.1.0. Sus dependencias auxiliares son
 mpltern, sympy, mpmath y requests, con urllib3, charset-normalizer e idna.
 Se reutilizan NumPy, pandas, scipy y matplotlib del entorno científico validado.
 
-Ejecutar desde la raíz mediante DEVRESOURCES_RUN.cmd y el intérprete del
-entorno aislado. La orden Python, con rutas elegidas para cada PC, es:
+Ejecutar desde la raíz usando el intérprete del entorno virtual aislado.
+La orden Python, con rutas elegidas para cada máquina, es:
 
     python benchmarks/benchmark_cipw.py --reference-deps RUTA_DEPENDENCIAS --output CARPETA_NUEVA
 

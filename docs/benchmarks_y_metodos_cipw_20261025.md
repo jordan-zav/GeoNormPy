@@ -143,7 +143,7 @@ y su [guía de ejecución](../benchmarks/README.md). El resumen contiene version
 hash del motor, hash del dataset público y del dataset local, hash del código
 del tag 1.0.0 y la semilla. Las salidas se guardan fuera del repositorio:
 
-D:\DevResources\Sessions\GeoNormPy\benchmark_20261025_1792981387384\results_final
+un directorio de sesión local aislado (results_final)
 
 Incluyen summary.json, CSV de controles, comparaciones por fila y sensibilidad,
 y benchmark_comparison.png y .pdf. Los intentos iniciales se conservaron:

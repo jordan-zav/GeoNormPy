@@ -1,0 +1,27 @@
+{
+  "title": "GeoNormPy: A Python engine for CIPW normative mineralogy",
+  "version": "1.1.0",
+  "upload_type": "software",
+  "description": "Open-source Python engine for reproducible CIPW normative mineralogy with versioned profiles and structured error reporting.",
+  "creators": [
+    {
+      "name": "Zavaleta Reyes, Jordan Angel Luciano",
+      "affiliation": "Universidad Nacional de Ingeniería (UNI)"
+    }
+  ],
+  "license": "GPL-3.0-or-later",
+  "keywords": [
+    "geochemistry",
+    "CIPW",
+    "normative mineralogy",
+    "igneous petrology",
+    "Python"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/jordan-zav/GeoNormPy",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
